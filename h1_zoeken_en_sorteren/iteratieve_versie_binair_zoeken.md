@@ -12,7 +12,7 @@ Noem je methode `zoek_binair`.
 Een voorbeeld van uitvoering vind je hieronder.
 
 ```
-index = zoek_binair([0, 10, 20, 30, 40, 50, 60, 70, 80, 90], 70)
+index = zoek_binair(70, [0, 10, 20, 30, 40, 50, 60, 70, 80, 90])
 print(f"index = {index}")
 ```
 Geeft als uitvoer
